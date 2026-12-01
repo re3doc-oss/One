@@ -1,0 +1,6 @@
+{
+  "name": "one.com Suomi — Kotisivut, Webhotelli & Verkkotunnukset",
+  "description": "Black Friday -tarjoukset: Luo ammattimainen kotisivu AI Kotisivukoneella, varaa verkkotunnus ja hanki luotettava webhotelli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
